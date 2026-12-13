@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ulker Mehdiyeva — Portfolyo</title>
-<meta name="claude:search" content="Halkla ilişkiler yöneticisi için dört dilli (Türkçe, İngilizce, Rusça, Azerbaycan dili) kişisel portfolyo sitesi. Cam efektli sabit üst menü, isim başlığı, hakkımda yazısı, medya ilişkileri, kurumsal iletişim, kriz iletişimi ve dijital PR uzmanlık kartları, deneyim zaman çizelgesi ve iletişim kutusu içerir. Dil ve açık/koyu tema düğmeleri vardır. PR uzmanı CV ve vitrin sitesi olarak da bilinir.">
+<title>Ad Soyad — Portfolyo</title>
+<meta name="claude:search" content="Halkla ilişkiler yöneticisi için dört dilli (Türkçe, İngilizce, Rusça, Azerbaycan dili) kişisel portfolyo sitesi. Cam efektli sabit üst menü, isim başlığı, hakkımda yazısı, medya ilişkileri, kurumsal iletişim, kriz iletişimi ve dijital PR uzmanlık kartları, video bağlantılı çalışma kartları, deneyim zaman çizelgesi ve iletişim kutusu içerir. Dil ve açık/koyu tema düğmeleri vardır. PR uzmanı CV ve vitrin sitesi olarak da bilinir.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
@@ -33,7 +33,7 @@ a{color:inherit}
 .bar{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;padding-top:10px}
 .brand{width:42px;height:42px;border-radius:14px;background:var(--g);color:var(--acc-ink);display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:1rem;text-decoration:none;flex:none;margin-bottom:10px;box-shadow:var(--shadow)}
 .links{display:flex;gap:4px;margin-left:12px;margin-bottom:10px}
-.links a{padding:9px 16px;border-radius:99px;text-decoration:none;font-size:.95rem;font-weight:500;color:var(--mute);white-space:nowrap;transition:background .2s,color .2s}
+.links a{padding:9px 13px;border-radius:99px;text-decoration:none;font-size:.95rem;font-weight:500;color:var(--mute);white-space:nowrap;transition:background .2s,color .2s}
 .links a:hover,.links a.on{background:var(--tint);color:var(--ink)}
 .tools{margin-left:auto;display:flex;gap:8px;align-items:center;margin-bottom:10px}
 .seg{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:99px;background:var(--surf)}
@@ -81,10 +81,10 @@ h2::after{content:"";display:block;width:44px;height:4px;border-radius:4px;backg
 .links2{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
 .panel .btn{background:rgba(255,255,255,.18);color:inherit;border-color:rgba(255,255,255,.35)}
 footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);font-size:.92rem;border-top:1px solid var(--line)}
-@media (max-width:760px){
+@media (max-width:880px){
   .bar{gap:0 10px}
-  .links{order:3;width:100%;margin:0;gap:0;display:grid;grid-template-columns:repeat(4,1fr)}
-  .links a{padding:11px 2px;border-radius:0;text-align:center;font-size:.82rem;border-bottom:3px solid transparent;overflow:hidden;text-overflow:ellipsis}
+  .links{order:3;width:100%;margin:0;gap:0;display:grid;grid-template-columns:repeat(5,1fr)}
+  .links a{padding:11px 0;border-radius:0;text-align:center;font-size:.72rem;letter-spacing:-.01em;border-bottom:3px solid transparent;overflow:hidden;text-overflow:ellipsis}
   .links a:hover{background:none}
   .links a.on{background:none;color:var(--acc);border-bottom-color:var(--acc)}
   .brand{margin-bottom:8px}
@@ -95,6 +95,18 @@ footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);fon
   .sec-grid{grid-template-columns:1fr}
   .btn{flex:1 1 150px}
 }
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:28px}
+.vid{display:flex;flex-direction:column;background:var(--surf);border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;box-shadow:var(--shadow);transition:transform .2s}
+.vid:hover{transform:translateY(-4px)}
+.thumb{position:relative;aspect-ratio:16/9;background:var(--g);display:grid;place-items:center;overflow:hidden}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.play{position:relative;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.92);color:#0F172A;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.vb{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vb h3{margin:0;font-size:1.12rem;font-weight:600;line-height:1.35}
+.vb p{margin:0;color:var(--mute)}
+.go{margin-top:auto;padding-top:6px;color:var(--acc);font-weight:600;font-size:.95rem}
+.go::after{content:" →"}
+.photo.has{background-size:cover;background-position:center;font-size:0;color:transparent}
 .cards{counter-reset:c}
 .card::after{counter-increment:c;content:"0" counter(c);position:absolute;right:22px;top:20px;font-family:var(--head);font-weight:700;font-size:1.5rem;color:var(--acc);opacity:.3}
 .card h3:first-child{margin-top:0;padding-right:36px}
@@ -103,10 +115,11 @@ footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);fon
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand ini" id="brand" href="#top">U.M</a>
+    <a class="brand ini" id="brand" href="#top">AS</a>
     <nav class="links" aria-label="Menu">
       <a href="#hakkimda" data-i="n1">Hakkımda</a>
-      <a href="#calismalar" data-i="n2">Uzmanlık</a>
+      <a href="#uzmanlik" data-i="n2">Uzmanlık</a>
+      <a href="#calismalarim" data-i="n5">Portfolyo</a>
       <a href="#deneyim" data-i="n3">Deneyim</a>
       <a href="#iletisim" data-i="n4">İletişim</a>
     </nav>
@@ -127,10 +140,10 @@ footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);fon
   <div class="wrap">
     <div class="hero">
       <div>
-        <h1 class="name"><span id="fn">Ulker</span> <span id="ln">Mehdiyeva</span></h1>
+        <h1 class="name"><span id="fn">Ad</span> <span id="ln">Soyad</span></h1>
         <p class="role" data-i="ro">Markaların hikâyesini doğru kişilere, doğru zamanda ve doğru kanaldan anlatan bir halkla ilişkiler yöneticisiyim.</p>
         <div class="btns">
-          <a class="btn main" href="#calismalar" data-i="b1">Neler yapıyorum</a>
+          <a class="btn main" href="#uzmanlik" data-i="b1">Neler yapıyorum</a>
           <a class="btn" href="#iletisim" data-i="b2">Bana yazın</a>
         </div>
       </div>
@@ -147,7 +160,7 @@ footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);fon
       </div>
     </section>
 
-    <section class="sec" id="calismalar">
+    <section class="sec" id="uzmanlik">
       <h2 data-i="wh2">Neler yapıyorum</h2>
       <div class="cards">
         <article class="card"><h3 data-i="c1t">Medya ilişkileri</h3><p data-i="c1p">Gazeteciler ve editörlerle güvene dayalı ilişkiler kurar, markanın haberlerini doğru mecralarda görünür kılarım.</p></article>
@@ -155,6 +168,11 @@ footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);fon
         <article class="card"><h3 data-i="c3t">Kriz iletişimi</h3><p data-i="c3p">Beklenmedik durumlarda hızlı, şeffaf ve kontrollü iletişimle markanın itibarını korurum.</p></article>
         <article class="card"><h3 data-i="c4t">Etkinlik ve dijital PR</h3><p data-i="c4p">Lansmanları, basın etkinliklerini ve sosyal medya çalışmalarını tek bir hikâye etrafında planlar ve yönetirim.</p></article>
       </div>
+    </section>
+
+    <section class="sec" id="calismalarim">
+      <h2 data-i="pw">Çalışmalarım</h2>
+      <div class="vgrid" id="vg"></div>
     </section>
 
     <section class="sec" id="deneyim">
@@ -182,7 +200,7 @@ footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);fon
 
 <script>
 /* ===== DÜZENLENECEK BÖLÜM: isim, iletişim ve deneyim ===== */
-var KISI={ad:"Ulker",soyad:"Mehdiyeva",ruAd:"",ruSoyad:"",eposta:"ornek@eposta.com",linkedin:"#",instagram:"#",cv:"#"};
+var KISI={ad:"Ulker",soyad:"Mehdiyeva",ruAd:"",ruSoyad:"",eposta:"ulker.mehdiyeva@gmail.com",linkedin:"https://www.linkedin.com/in/ulker-mehdiyeva/",instagram:"https://www.instagram.com/meetmuse.ai/",cv:"#",foto:"photo.jpg"};
 /* Her kayıt bir deneyim ya da eğitimdir. Metin yazarken dil bölümlerini (tr, en, ru, az) doldurun.
    Bir dili boş bırakırsanız o dilde Türkçesi görünür. */
 var DENEYIM=[
@@ -193,10 +211,17 @@ var DENEYIM=[
  {org:"Kurum adı",donem:"2021 – 2024",unvan:{tr:"Önceki görev"},yazi:{tr:"Bu görevdeki sorumluluklarınızı ve başarılarınızı yazın."}},
  {org:"Üniversite adı",donem:"20XX",unvan:{tr:"Bölüm adı",en:"Department",ru:"Специальность",az:"İxtisas"}}
 ];
+/* Çalışmalarım bölümü: her kayıt bir videodur. link = video adresi (YouTube, Vimeo, Instagram vb.).
+   kapak = isteğe bağlı kapak görseli dosya adı (YouTube linklerinde kapak otomatik gelir). */
+var CALISMALAR=[
+ {link:"#",kapak:"",baslik:{tr:"Video başlığı"},aciklama:{tr:"Bu çalışmanın ne olduğunu ve sizin rolünüzü iki üç cümleyle anlatın."}},
+ {link:"#",kapak:"",baslik:{tr:"İkinci video"},aciklama:{tr:"Kısa bir açıklama ekleyin."}},
+ {link:"#",kapak:"",baslik:{tr:"Üçüncü video"},aciklama:{tr:"Kısa bir açıklama ekleyin."}}
+];
 /* ===== DÜZENLENECEK BÖLÜM SONU ===== */
 (function(){
   var D={
-  en:{n1:"About",n2:"Expertise",n3:"Experience",n4:"Contact",
+  en:{n1:"About",n2:"Expertise",n3:"Experience",n4:"Contact",n5:"Portfolio",pw:"My work",v1:"Watch video",
   ro:"I’m a public relations manager who tells a brand’s story to the right people, at the right time, through the right channel.",
   b1:"What I do",b2:"Write to me",
   a1:"I manage media relations, corporate communications and reputation for brands. I always start with one clear question: who does this brand want to speak to, what does it want to say, and why should that person care?",
@@ -207,7 +232,7 @@ var DENEYIM=[
   c3t:"Crisis communication",c3p:"In unexpected situations, I protect a brand’s reputation with fast, transparent and controlled communication.",
   c4t:"Events and digital PR",c4p:"I plan and run launches, press events and social media work around a single story.",
   l3:"Download CV",ft:"© 2026 {n}. All rights reserved.",ti:"{n} — Portfolio",ar:"Switch between light and dark theme"},
-  ru:{n1:"Обо мне",n2:"Экспертиза",n3:"Опыт",n4:"Контакты",
+  ru:{n1:"Обо мне",n2:"Услуги",n3:"Опыт",n4:"Контакты",n5:"Портфолио",pw:"Мои работы",v1:"Смотреть видео",
   ro:"Я PR-менеджер: рассказываю историю бренда нужным людям, в нужное время и по нужному каналу.",
   b1:"Чем я занимаюсь",b2:"Написать мне",
   a1:"Я веду медиарелейшнз, корпоративные коммуникации и управление репутацией брендов. Я всегда начинаю с одного чёткого вопроса: кому бренд хочет что-то сказать и почему этому человеку это должно быть важно?",
@@ -218,7 +243,7 @@ var DENEYIM=[
   c3t:"Кризисные коммуникации",c3p:"В непредвиденных ситуациях защищаю репутацию бренда быстрой, открытой и управляемой коммуникацией.",
   c4t:"События и digital PR",c4p:"Планирую и провожу запуски, пресс-мероприятия и работу в соцсетях вокруг одной истории.",
   l3:"Скачать резюме",ft:"© 2026 {n}. Все права защищены.",ti:"{n} — Портфолио",ar:"Переключить светлую и тёмную тему"},
-  az:{n1:"Haqqımda",n2:"Ekspertiza",n3:"Təcrübə",n4:"Əlaqə",
+  az:{n1:"Haqqımda",n2:"Ekspertiza",n3:"Təcrübə",n4:"Əlaqə",n5:"Portfolio",pw:"İşlərim",v1:"Videoya bax",
   ro:"Mən brendlərin hekayəsini doğru insanlara, doğru vaxtda və doğru kanal vasitəsilə çatdıran ictimaiyyətlə əlaqələr menecerəm.",
   b1:"Nə ilə məşğulam",b2:"Mənə yazın",
   a1:"Brendlərin media əlaqələrini, korporativ kommunikasiyasını və nüfuzunun idarə olunmasını həyata keçirirəm. İşə həmişə bir aydın sualla başlayıram: bu brend kimə nə demək istəyir və qarşıdakı insan bunu niyə vacib saymalıdır?",
@@ -235,8 +260,11 @@ var DENEYIM=[
   els.forEach(function(e){e._tr=e.textContent});
   function t(x,l){if(!x)return'';if(typeof x==='string')return x;return x[l]||x.tr||''}
   function $(id){return document.getElementById(id)}
+  var TRV1="Videoyu izle";
+  function ytThumb(u){var m=(u||'').match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);return m?'https://i.ytimg.com/vi/'+m[1]+'/hqdefault.jpg':''}
   $('mail').href='mailto:'+KISI.eposta;$('mail').textContent=KISI.eposta;
   $('lk1').href=KISI.linkedin;$('lk2').href=KISI.instagram;$('lk3').href=KISI.cv;
+  if(KISI.foto){var ph=document.querySelector('.photo');ph.style.backgroundImage='url("'+KISI.foto+'")';ph.classList.add('has')}
   function setLang(l){
     var n=(l==='ru'&&KISI.ruAd)?[KISI.ruAd,KISI.ruSoyad]:[KISI.ad,KISI.soyad],full=n[0]+' '+n[1];
     var ini=(n[0].charAt(0)+n[1].charAt(0)).toLocaleUpperCase(l);
@@ -255,6 +283,18 @@ var DENEYIM=[
       a.appendChild(h);a.appendChild(s);
       if(y){var p=document.createElement('p');p.textContent=y;a.appendChild(p)}
       tl.appendChild(a);
+    });
+    var vg=$('vg');vg.textContent='';
+    CALISMALAR.forEach(function(c){
+      var a=document.createElement('a'),th=document.createElement('div'),pl=document.createElement('span'),b=document.createElement('div'),h=document.createElement('h3'),p=document.createElement('p'),g=document.createElement('span'),src=c.kapak||ytThumb(c.link);
+      a.className='vid';a.href=c.link||'#';
+      if(c.link&&c.link!=='#'){a.target='_blank';a.rel='noopener noreferrer'}
+      th.className='thumb';
+      if(src){var im=document.createElement('img');im.alt='';im.loading='lazy';im.src=src;im.onerror=function(){im.remove()};th.appendChild(im)}
+      pl.className='play';pl.innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';th.appendChild(pl);
+      b.className='vb';h.textContent=t(c.baslik,l);p.textContent=t(c.aciklama,l);
+      g.className='go';g.textContent=(l==='tr'||!D[l].v1)?TRV1:D[l].v1;
+      b.appendChild(h);b.appendChild(p);b.appendChild(g);a.appendChild(th);a.appendChild(b);vg.appendChild(a);
     });
   }
   lb.forEach(function(b){b.addEventListener('click',function(){
