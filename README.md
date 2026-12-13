@@ -1,1 +1,1 @@
-https://github.com/metinyegencik/ulkerSite/settings/pages
+https://metinyegencik.github.io/ulkerSite/
