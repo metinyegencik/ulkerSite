@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ad Soyad — Portfolyo</title>
-<meta name="claude:search" content="Dört dilli (Türkçe, İngilizce, Rusça, Azerbaycan dili) kişisel portfolyo ve tanıtım sitesi şablonu. Cam efektli sabit üst menü, büyük isim başlığı, fotoğraf çerçevesi, rakamlarla özet, hakkımda yazısı, çalışma kartları, deneyim zaman çizelgesi ve renkli iletişim kutusu içerir. Dil ve açık/koyu tema düğmeleri vardır. Kişisel web sitesi, CV sitesi veya vitrin sayfası olarak da bilinir.">
+<title>Ulker Mehdiyeva — Portfolyo</title>
+<meta name="claude:search" content="Halkla ilişkiler yöneticisi için dört dilli (Türkçe, İngilizce, Rusça, Azerbaycan dili) kişisel portfolyo sitesi. Cam efektli sabit üst menü, isim başlığı, hakkımda yazısı, medya ilişkileri, kurumsal iletişim, kriz iletişimi ve dijital PR uzmanlık kartları, deneyim zaman çizelgesi ve iletişim kutusu içerir. Dil ve açık/koyu tema düğmeleri vardır. PR uzmanı CV ve vitrin sitesi olarak da bilinir.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
@@ -62,7 +62,7 @@ h2{font-family:var(--head);font-weight:700;font-size:clamp(1.6rem,4vw,2rem);line
 h2::after{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--g);margin-top:12px}
 .about{max-width:62ch}
 .about p{margin:0 0 1em}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
 .card{position:relative;overflow:hidden;background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:26px 24px 24px;box-shadow:var(--shadow);transition:transform .2s}
 .card:hover{transform:translateY(-4px)}
 .card::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--g)}
@@ -95,20 +95,23 @@ footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);fon
   .sec-grid{grid-template-columns:1fr}
   .btn{flex:1 1 150px}
 }
+.cards{counter-reset:c}
+.card::after{counter-increment:c;content:"0" counter(c);position:absolute;right:22px;top:20px;font-family:var(--head);font-weight:700;font-size:1.5rem;color:var(--acc);opacity:.3}
+.card h3:first-child{margin-top:0;padding-right:36px}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Ad Soyad">AS</a>
+    <a class="brand ini" id="brand" href="#top">U.M</a>
     <nav class="links" aria-label="Menu">
       <a href="#hakkimda" data-i="n1">Hakkımda</a>
-      <a href="#calismalar" data-i="n2">Çalışmalar</a>
+      <a href="#calismalar" data-i="n2">Uzmanlık</a>
       <a href="#deneyim" data-i="n3">Deneyim</a>
       <a href="#iletisim" data-i="n4">İletişim</a>
     </nav>
     <div class="tools">
-      <div class="seg lang" role="group" aria-label="Dil / Language / Dil / Язык">
+      <div class="seg lang" role="group" aria-label="Dil / Language / Язык / Dil">
         <button type="button" data-l="tr">TR</button>
         <button type="button" data-l="en">EN</button>
         <button type="button" data-l="ru">RU</button>
@@ -124,127 +127,150 @@ footer{margin-top:clamp(48px,7vw,84px);padding:26px 0 40px;color:var(--mute);fon
   <div class="wrap">
     <div class="hero">
       <div>
-        <h1 class="name"><span data-i="fn">Ad</span> <span data-i="ln">Soyad</span></h1>
-        <p class="role" data-i="ro">Mesleğiniz burada: ne yaptığınızı tek cümleyle anlatın.</p>
+        <h1 class="name"><span id="fn">Ulker</span> <span id="ln">Mehdiyeva</span></h1>
+        <p class="role" data-i="ro">Markaların hikâyesini doğru kişilere, doğru zamanda ve doğru kanaldan anlatan bir halkla ilişkiler yöneticisiyim.</p>
         <div class="btns">
-          <a class="btn main" href="#calismalar" data-i="b1">Çalışmalarıma bak</a>
+          <a class="btn main" href="#calismalar" data-i="b1">Neler yapıyorum</a>
           <a class="btn" href="#iletisim" data-i="b2">Bana yazın</a>
         </div>
       </div>
-      <div class="frame" aria-hidden="true"><div class="photo">AS</div></div>
-    </div>
-
-    <div class="stats">
-      <div class="stat"><b>10+</b><span data-i="s1">Yıllık deneyim</span></div>
-      <div class="stat"><b>50+</b><span data-i="s2">Tamamlanan proje</span></div>
-      <div class="stat"><b>40+</b><span data-i="s3">Mutlu müşteri</span></div>
+      <div class="frame" aria-hidden="true"><div class="photo ini">AS</div></div>
     </div>
 
     <section class="sec" id="hakkimda">
       <div class="sec-grid">
         <h2 data-i="n1">Hakkımda</h2>
         <div class="about">
-          <p data-i="a1">Kendinizi burada tanıtın. Ne iş yaptığınızı, kaç yıldır yaptığınızı ve insanların sizinle çalışırken ne bulacağını iki ya da üç kısa paragrafla anlatın.</p>
-          <p data-i="a2">İkinci paragrafta sizi farklı kılan şeyi yazın: çalışma tarzınız, uzmanlık alanınız ya da gurur duyduğunuz bir iş.</p>
+          <p data-i="a1">Halkla ilişkiler alanında markaların medya ilişkilerini, kurumsal iletişimini ve itibar yönetimini yürütüyorum. İşime her zaman net bir soruyla başlarım: Bu marka kime, ne söylemek istiyor ve karşısındaki insan bunu neden önemsesin?</p>
+          <p data-i="a2">İletişimi yalnızca duyuru yapmak olarak görmüyorum. İyi bir PR çalışması dinlemekle, doğru zamanlamayla ve güven kurmakla başlar. Gazetecilerle, ekiplerle ve müşterilerle şeffaf, uzun soluklu ilişkiler kurmaya önem veririm.</p>
         </div>
       </div>
     </section>
 
     <section class="sec" id="calismalar">
-      <h2 data-i="wh2">Seçilmiş çalışmalar</h2>
+      <h2 data-i="wh2">Neler yapıyorum</h2>
       <div class="cards">
-        <article class="card"><time>2026</time><h3 data-i="w1t">Çalışma adı</h3><p data-i="w1p">Bu çalışmada ne yaptığınızı ve sonucun ne olduğunu bir iki cümleyle anlatın.</p></article>
-        <article class="card"><time>2025</time><h3 data-i="w2t">İkinci çalışma</h3><p data-i="w2p">Kısa bir açıklama ekleyin. Varsa bir bağlantı da verebilirsiniz.</p></article>
-        <article class="card"><time>2024</time><h3 data-i="w3t">Üçüncü çalışma</h3><p data-i="w3p">Kısa bir açıklama ekleyin.</p></article>
+        <article class="card"><h3 data-i="c1t">Medya ilişkileri</h3><p data-i="c1p">Gazeteciler ve editörlerle güvene dayalı ilişkiler kurar, markanın haberlerini doğru mecralarda görünür kılarım.</p></article>
+        <article class="card"><h3 data-i="c2t">Kurumsal iletişim ve itibar</h3><p data-i="c2p">Markanın sesini tutarlı kılan mesajları, stratejiyi ve itibar yönetimi planlarını oluştururum.</p></article>
+        <article class="card"><h3 data-i="c3t">Kriz iletişimi</h3><p data-i="c3p">Beklenmedik durumlarda hızlı, şeffaf ve kontrollü iletişimle markanın itibarını korurum.</p></article>
+        <article class="card"><h3 data-i="c4t">Etkinlik ve dijital PR</h3><p data-i="c4p">Lansmanları, basın etkinliklerini ve sosyal medya çalışmalarını tek bir hikâye etrafında planlar ve yönetirim.</p></article>
       </div>
     </section>
 
     <section class="sec" id="deneyim">
       <div class="sec-grid">
         <h2 data-i="n3">Deneyim</h2>
-        <div class="tl">
-          <article><h3 data-i="e1t">Görev adı</h3><small data-i="e1s">Kurum adı · 2024 – Devam ediyor</small><p data-i="e1p">Görevinizde neler yaptığınızı kısaca yazın.</p></article>
-          <article><h3 data-i="e2t">Önceki görev</h3><small data-i="e2s">Kurum adı · 2021 – 2024</small><p data-i="e2p">Bu görevdeki sorumluluklarınızı ve başarılarınızı yazın.</p></article>
-          <article><h3 data-i="e3t">Eğitim</h3><small data-i="e3s">Üniversite adı · Bölüm</small><p data-i="e3p">Mezuniyet yılı ve varsa sertifikalarınız.</p></article>
-        </div>
+        <div class="tl" id="tl"></div>
       </div>
     </section>
 
     <section class="sec" id="iletisim">
       <h2 data-i="n4" style="margin-bottom:28px">İletişim</h2>
       <div class="panel">
-        <a class="mail" href="mailto:ornek@eposta.com">ornek@eposta.com</a>
+        <a class="mail" id="mail" href="#">e-posta</a>
         <div class="links2">
-          <a class="btn" href="#">LinkedIn</a>
-          <a class="btn" href="#">Instagram</a>
-          <a class="btn" href="#" data-i="l3">CV indir</a>
+          <a class="btn" id="lk1" href="#">LinkedIn</a>
+          <a class="btn" id="lk2" href="#">Instagram</a>
+          <a class="btn" id="lk3" href="#" data-i="l3">CV indir</a>
         </div>
       </div>
     </section>
 
-    <footer data-i="ft">© 2026 Ad Soyad. Tüm hakları saklıdır.</footer>
+    <footer data-i="ft">© 2026 {n}. Tüm hakları saklıdır.</footer>
   </div>
 </main>
+
 <script>
+/* ===== DÜZENLENECEK BÖLÜM: isim, iletişim ve deneyim ===== */
+var KISI={ad:"Ulker",soyad:"Mehdiyeva",ruAd:"",ruSoyad:"",eposta:"ornek@eposta.com",linkedin:"#",instagram:"#",cv:"#"};
+/* Her kayıt bir deneyim ya da eğitimdir. Metin yazarken dil bölümlerini (tr, en, ru, az) doldurun.
+   Bir dili boş bırakırsanız o dilde Türkçesi görünür. */
+var DENEYIM=[
+ {org:"Kurum adı",
+  donem:{tr:"2024 – Devam ediyor",en:"2024 – Present",ru:"2024 – настоящее время",az:"2024 – Davam edir"},
+  unvan:{tr:"Halkla İlişkiler Yöneticisi",en:"Public Relations Manager",ru:"PR-менеджер",az:"İctimaiyyətlə Əlaqələr Meneceri"},
+  yazi:{tr:"Görevinizde neler yaptığınızı kısaca yazın."}},
+ {org:"Kurum adı",donem:"2021 – 2024",unvan:{tr:"Önceki görev"},yazi:{tr:"Bu görevdeki sorumluluklarınızı ve başarılarınızı yazın."}},
+ {org:"Üniversite adı",donem:"20XX",unvan:{tr:"Bölüm adı",en:"Department",ru:"Специальность",az:"İxtisas"}}
+];
+/* ===== DÜZENLENECEK BÖLÜM SONU ===== */
 (function(){
   var D={
-  en:{n1:"About",n2:"Work",n3:"Experience",n4:"Contact",th:"Theme",fn:"First",ln:"Last",
-  ro:"Your profession goes here: describe what you do in one sentence.",b1:"See my work",b2:"Write to me",
-  a1:"Introduce yourself here. Say what you do, how long you’ve been doing it, and what people can expect when they work with you, in two or three short paragraphs.",
-  a2:"In the second paragraph, write what sets you apart: your way of working, your specialty, or a project you’re proud of.",
-  wh2:"Selected work",w1t:"Project name",w1p:"Describe in a sentence or two what you did in this project and what the result was.",
-  w2t:"Second project",w2p:"Add a short description. You can add a link too.",w3t:"Third project",w3p:"Add a short description.",
-  e1t:"Job title",e1s:"Company name · 2024 – Present",e1p:"Briefly describe what you do in this role.",
-  e2t:"Previous role",e2s:"Company name · 2021 – 2024",e2p:"Describe your responsibilities and achievements in this role.",
-  e3t:"Education",e3s:"University name · Department",e3p:"Graduation year and any certificates.",
-  l3:"Download CV",s1:"Years of experience",s2:"Projects completed",s3:"Happy clients",ft:"© 2026 First Last. All rights reserved.",ti:"First Last — Portfolio",ar:"Switch between light and dark theme"},
-  az:{n1:"Haqqımda",n2:"İşlər",n3:"Təcrübə",n4:"Əlaqə",fn:"Ad",ln:"Soyad",
-  ro:"Peşənizi burada yazın: nə ilə məşğul olduğunuzu bir cümlə ilə izah edin.",b1:"İşlərimə bax",b2:"Mənə yazın",
-  a1:"Özünüzü burada təqdim edin. İki-üç qısa abzasla nə iş gördüyünüzü, nə vaxtdan bununla məşğul olduğunuzu və sizinlə işləyənləri nələrin gözlədiyini yazın.",
-  a2:"İkinci abzasda sizi fərqləndirən cəhəti yazın: iş tərziniz, ixtisasınız və ya qürur duyduğunuz layihə.",
-  wh2:"Seçilmiş işlər",w1t:"Layihənin adı",w1p:"Bu layihədə nə etdiyinizi və nəticənin nə olduğunu bir-iki cümlə ilə izah edin.",
-  w2t:"İkinci layihə",w2p:"Qısa izah əlavə edin. İstəsəniz, keçid də verə bilərsiniz.",w3t:"Üçüncü layihə",w3p:"Qısa izah əlavə edin.",
-  e1t:"Vəzifə",e1s:"Qurumun adı · 2024 – Davam edir",e1p:"Bu vəzifədə nə etdiyinizi qısaca yazın.",
-  e2t:"Əvvəlki vəzifə",e2s:"Qurumun adı · 2021 – 2024",e2p:"Bu vəzifədəki məsuliyyətlərinizi və uğurlarınızı yazın.",
-  e3t:"Təhsil",e3s:"Universitetin adı · İxtisas",e3p:"Bitirmə ili və varsa sertifikatlarınız.",
-  l3:"CV yüklə",s1:"İllik təcrübə",s2:"Tamamlanmış layihə",s3:"Məmnun müştəri",ft:"© 2026 Ad Soyad. Bütün hüquqlar qorunur.",ti:"Ad Soyad — Portfolio",ar:"Açıq və tünd mövzu arasında keç"},
-  ru:{n1:"Обо мне",n2:"Работы",n3:"Опыт",n4:"Контакты",th:"Тема",fn:"Имя",ln:"Фамилия",
-  ro:"Здесь ваша профессия: опишите одним предложением, чем вы занимаетесь.",b1:"Смотреть работы",b2:"Написать мне",
-  a1:"Расскажите здесь о себе. В двух-трёх коротких абзацах напишите, чем вы занимаетесь, как давно и чего ждать тем, кто с вами работает.",
-  a2:"Во втором абзаце напишите, чем вы отличаетесь: ваш стиль работы, специализация или проект, которым вы гордитесь.",
-  wh2:"Избранные работы",w1t:"Название проекта",w1p:"В одном-двух предложениях опишите, что вы сделали в этом проекте и каков результат.",
-  w2t:"Второй проект",w2p:"Добавьте краткое описание. Можно добавить и ссылку.",w3t:"Третий проект",w3p:"Добавьте краткое описание.",
-  e1t:"Должность",e1s:"Название компании · 2024 – настоящее время",e1p:"Коротко опишите, чем вы занимаетесь на этой должности.",
-  e2t:"Предыдущая должность",e2s:"Название компании · 2021 – 2024",e2p:"Опишите обязанности и достижения на этой должности.",
-  e3t:"Образование",e3s:"Название университета · Факультет",e3p:"Год окончания и сертификаты, если есть.",
-  l3:"Скачать резюме",s1:"Лет опыта",s2:"Завершённых проектов",s3:"Довольных клиентов",ft:"© 2026 Имя Фамилия. Все права защищены.",ti:"Имя Фамилия — Портфолио",ar:"Переключить светлую и тёмную тему"}
+  en:{n1:"About",n2:"Expertise",n3:"Experience",n4:"Contact",
+  ro:"I’m a public relations manager who tells a brand’s story to the right people, at the right time, through the right channel.",
+  b1:"What I do",b2:"Write to me",
+  a1:"I manage media relations, corporate communications and reputation for brands. I always start with one clear question: who does this brand want to speak to, what does it want to say, and why should that person care?",
+  a2:"I don’t see communication as just making announcements. Good PR starts with listening, timing and building trust. I value open, long-term relationships with journalists, teams and clients.",
+  wh2:"What I do",
+  c1t:"Media relations",c1p:"I build trust-based relationships with journalists and editors and get a brand’s news in front of the right audiences.",
+  c2t:"Corporate communications and reputation",c2p:"I develop the messages, strategy and reputation plans that keep a brand’s voice consistent.",
+  c3t:"Crisis communication",c3p:"In unexpected situations, I protect a brand’s reputation with fast, transparent and controlled communication.",
+  c4t:"Events and digital PR",c4p:"I plan and run launches, press events and social media work around a single story.",
+  l3:"Download CV",ft:"© 2026 {n}. All rights reserved.",ti:"{n} — Portfolio",ar:"Switch between light and dark theme"},
+  ru:{n1:"Обо мне",n2:"Экспертиза",n3:"Опыт",n4:"Контакты",
+  ro:"Я PR-менеджер: рассказываю историю бренда нужным людям, в нужное время и по нужному каналу.",
+  b1:"Чем я занимаюсь",b2:"Написать мне",
+  a1:"Я веду медиарелейшнз, корпоративные коммуникации и управление репутацией брендов. Я всегда начинаю с одного чёткого вопроса: кому бренд хочет что-то сказать и почему этому человеку это должно быть важно?",
+  a2:"Коммуникация для меня — это не только объявления. Хороший PR начинается с умения слушать, чувства времени и доверия. Я ценю открытые долгосрочные отношения с журналистами, командами и клиентами.",
+  wh2:"Чем я занимаюсь",
+  c1t:"Работа со СМИ",c1p:"Выстраиваю доверительные отношения с журналистами и редакторами и помогаю новостям бренда дойти до нужной аудитории.",
+  c2t:"Корпоративные коммуникации и репутация",c2p:"Разрабатываю сообщения, стратегию и планы управления репутацией, которые делают голос бренда последовательным.",
+  c3t:"Кризисные коммуникации",c3p:"В непредвиденных ситуациях защищаю репутацию бренда быстрой, открытой и управляемой коммуникацией.",
+  c4t:"События и digital PR",c4p:"Планирую и провожу запуски, пресс-мероприятия и работу в соцсетях вокруг одной истории.",
+  l3:"Скачать резюме",ft:"© 2026 {n}. Все права защищены.",ti:"{n} — Портфолио",ar:"Переключить светлую и тёмную тему"},
+  az:{n1:"Haqqımda",n2:"Ekspertiza",n3:"Təcrübə",n4:"Əlaqə",
+  ro:"Mən brendlərin hekayəsini doğru insanlara, doğru vaxtda və doğru kanal vasitəsilə çatdıran ictimaiyyətlə əlaqələr menecerəm.",
+  b1:"Nə ilə məşğulam",b2:"Mənə yazın",
+  a1:"Brendlərin media əlaqələrini, korporativ kommunikasiyasını və nüfuzunun idarə olunmasını həyata keçirirəm. İşə həmişə bir aydın sualla başlayıram: bu brend kimə nə demək istəyir və qarşıdakı insan bunu niyə vacib saymalıdır?",
+  a2:"Kommunikasiyanı yalnız elan vermək kimi görmürəm. Yaxşı PR dinləməklə, düzgün zamanlamaqla və etimad qurmaqla başlayır. Jurnalistlərlə, komandalarla və müştərilərlə şəffaf, uzunmüddətli münasibətlər qurmağa önəm verirəm.",
+  wh2:"Nə ilə məşğulam",
+  c1t:"Media əlaqələri",c1p:"Jurnalistlər və redaktorlarla etimada əsaslanan münasibətlər qurur, brendin xəbərlərini doğru auditoriyaya çatdırıram.",
+  c2t:"Korporativ kommunikasiya və nüfuz",c2p:"Brendin səsini ardıcıl edən mesajları, strategiyanı və nüfuz idarəçiliyi planlarını hazırlayıram.",
+  c3t:"Böhran kommunikasiyası",c3p:"Gözlənilməz hallarda sürətli, şəffaf və nəzarətli kommunikasiya ilə brendin nüfuzunu qoruyuram.",
+  c4t:"Tədbirlər və rəqəmsal PR",c4p:"Lansmanları, mətbuat tədbirlərini və sosial media işini vahid bir hekayə ətrafında planlaşdırır və idarə edirəm.",
+  l3:"CV yüklə",ft:"© 2026 {n}. Bütün hüquqlar qorunur.",ti:"{n} — Portfolio",ar:"Açıq və tünd mövzu arasında keç"}
   };
-  var AR={tr:"Açık ve koyu tema arasında geçiş yap"},TI={tr:document.title};
-  var r=document.documentElement,els=document.querySelectorAll('[data-i]'),tema=document.getElementById('tema'),lb=document.querySelectorAll('[data-l]');
+  var r=document.documentElement,els=[].slice.call(document.querySelectorAll('[data-i]')),tema=document.getElementById('tema'),lb=[].slice.call(document.querySelectorAll('[data-l]'));
+  var ARTR="Açık ve koyu tema arasında geçiş yap",TI="{n} — Portfolyo";
   els.forEach(function(e){e._tr=e.textContent});
+  function t(x,l){if(!x)return'';if(typeof x==='string')return x;return x[l]||x.tr||''}
+  function $(id){return document.getElementById(id)}
+  $('mail').href='mailto:'+KISI.eposta;$('mail').textContent=KISI.eposta;
+  $('lk1').href=KISI.linkedin;$('lk2').href=KISI.instagram;$('lk3').href=KISI.cv;
   function setLang(l){
+    var n=(l==='ru'&&KISI.ruAd)?[KISI.ruAd,KISI.ruSoyad]:[KISI.ad,KISI.soyad],full=n[0]+' '+n[1];
+    var ini=(n[0].charAt(0)+n[1].charAt(0)).toLocaleUpperCase(l);
     r.lang=l;
-    els.forEach(function(e){var k=e.getAttribute('data-i');e.textContent=(l==='tr'||!D[l][k])?e._tr:D[l][k]});
-    document.title=l==='tr'?TI.tr:D[l].ti;
-    tema.setAttribute('aria-label',l==='tr'?AR.tr:D[l].ar);
+    els.forEach(function(e){var k=e.getAttribute('data-i'),v=(l==='tr'||!D[l][k])?e._tr:D[l][k];e.textContent=v.replace('{n}',full)});
+    document.title=(l==='tr'?TI:D[l].ti).replace('{n}',full);
+    tema.setAttribute('aria-label',l==='tr'?ARTR:D[l].ar);
     lb.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===l?'true':'false')});
+    $('fn').textContent=n[0];$('ln').textContent=n[1];
+    [].forEach.call(document.querySelectorAll('.ini'),function(e){e.textContent=ini});
+    $('brand').setAttribute('aria-label',full);
+    var tl=$('tl');tl.textContent='';
+    DENEYIM.forEach(function(d){
+      var a=document.createElement('article'),h=document.createElement('h3'),s=document.createElement('small'),y=t(d.yazi,l);
+      h.textContent=t(d.unvan,l);s.textContent=t(d.org,l)+' · '+t(d.donem,l);
+      a.appendChild(h);a.appendChild(s);
+      if(y){var p=document.createElement('p');p.textContent=y;a.appendChild(p)}
+      tl.appendChild(a);
+    });
   }
   lb.forEach(function(b){b.addEventListener('click',function(){
     var l=b.getAttribute('data-l');setLang(l);try{localStorage.setItem('dil',l)}catch(e){}
   })});
   var l0='tr';
-  try{var s=localStorage.getItem('dil');if(s==='en'||s==='ru'||s==='az'||s==='tr')l0=s;var t=localStorage.getItem('tema');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}
+  try{var s=localStorage.getItem('dil');if(s==='en'||s==='ru'||s==='az'||s==='tr')l0=s;var th=localStorage.getItem('tema');if(th==='light'||th==='dark')r.setAttribute('data-theme',th)}catch(e){}
   setLang(l0);
   tema.addEventListener('click',function(){
     var cur=r.getAttribute('data-theme');
     var dark=cur?cur==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
-    var n=dark?'light':'dark';
-    r.setAttribute('data-theme',n);
-    try{localStorage.setItem('tema',n)}catch(e){}
+    var nx=dark?'light':'dark';
+    r.setAttribute('data-theme',nx);
+    try{localStorage.setItem('tema',nx)}catch(e){}
   });
 })();
-</script>
-<script>
 (function(){
   var ls=[].slice.call(document.querySelectorAll('.links a')),ss=ls.map(function(a){return document.querySelector(a.getAttribute('href'))});
   if(!('IntersectionObserver' in window))return;
